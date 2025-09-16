@@ -1,0 +1,18 @@
+<resources>
+    <string-array name="room_types">
+        <item>Deluxe Room|15000</item>
+        <item>Ocean View Suite|22000</item>
+        <item>Double Room|18000</item>
+        <item>Single Room|12000</item>
+    </string-array>
+
+    <string-array name="service_types">
+        <item>The Spa|5000</item>
+        <item>Poolside Bar|2500</item>
+        <item>The Gym|1500</item>
+        <item>poolside cabanas|3500</item>
+        <item>Airport Pickup|4000</item>
+        <item>City Tour and Beach Tours|7000</item>
+    </string-array>
+
+</resources>

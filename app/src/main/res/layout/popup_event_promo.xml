@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/black"
+    android:padding="16dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Top Event Image -->
+        <ImageView
+            android:id="@+id/imgEvent"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/musical"
+            android:contentDescription="Event Banner" />
+
+        <!-- Close Button -->
+        <ImageButton
+            android:id="@+id/btnClosePopup"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentEnd="true"
+            android:layout_margin="12dp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_close"
+            android:contentDescription="Close Popup" />
+
+        <!-- Content Layout -->
+        <LinearLayout
+            android:layout_below="@id/imgEvent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="16dp"
+            android:paddingBottom="16dp">
+
+            <!-- Event Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Musical Night  Dinner Buffet"
+                android:textColor="#D4FF00"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:layout_gravity="center_horizontal" />
+
+            <!-- Event Description -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Join us for an unforgettable evening on October 15 with live music and a delicious buffet!"
+                android:textColor="#FF4444"
+                android:layout_marginTop="8dp"
+                android:textSize="16sp"
+                android:textAlignment="center" />
+
+            <!-- Ticket Price -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🎫 Ticket Price: LKR 3500"
+                android:textColor="#FF6666"
+                android:textSize="16sp"
+                android:layout_marginTop="12dp" />
+
+            <!-- Special Offer -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🎉 Special Offer: Free entrance for guests who visit MAT Resort between\nAug 30 – Sep 30!"
+                android:textColor="#FF00FF"
+                android:textSize="15sp"
+                android:layout_marginTop="8dp" />
+
+            <!-- Location -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📍 Location: Resort"
+                android:textColor="#DDDDDD"
+                android:textSize="15sp"
+                android:layout_marginTop="8dp" />
+
+            <!-- Footer -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Don't miss out on this magical night!"
+                android:textColor="#FFFFFF"
+                android:textStyle="italic"
+                android:textSize="15sp"
+                android:layout_marginTop="12dp"
+                android:textAlignment="center" />
+
+        </LinearLayout>
+    </RelativeLayout>
+</ScrollView>

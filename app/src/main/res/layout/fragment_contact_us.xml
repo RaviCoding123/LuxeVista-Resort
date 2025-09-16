@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background Image -->
+    <ImageView
+        android:id="@+id/bgImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/contact"
+        android:contentDescription="Background"
+        android:alpha="0.3" />
+    <!-- Optional: for light overlay effect -->
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:id="@+id/contactScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Heading -->
+            <TextView
+                android:id="@+id/tvContactHeading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CONTACT-US"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_gravity="center_horizontal"
+                android:textColor="#002147"
+                android:paddingBottom="16dp" />
+
+            <!-- Sub-heading and description -->
+            <TextView
+                android:id="@+id/tvSubTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="WE ARE HERE FOR YOU"
+                android:textStyle="bold"
+                android:textSize="18sp"
+                android:textColor="#002147"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvSubText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="At Luxury Hotels, we take our customers seriously. Do you have any enquiries, complaints or requests, please forward it to our support desk and we will get back to you as soon as possible."
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:paddingBottom="24dp" />
+
+            <!-- Contact Info -->
+            <TextView
+                android:id="@+id/tvAddress"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="497 Kandy"
+                android:textSize="14sp"
+                android:textColor="#333333"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/tvMapLink"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="View map ➝"
+                android:textStyle="bold"
+                android:textColor="#002147"
+                android:paddingBottom="16dp" />
+
+            <TextView
+                android:id="@+id/tvPhone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Phone: +7608570850"
+                android:textColor="#333333"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:id="@+id/tvEmail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Email: LuxeVista Resort,@gmail.com"
+                android:textColor="#333333"
+                android:paddingBottom="24dp" />
+
+            <!-- Form -->
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Name"
+                android:inputType="textPersonName"
+                android:background="@android:drawable/edit_text"
+                android:padding="10dp"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Email Address"
+                android:inputType="textEmailAddress"
+                android:background="@android:drawable/edit_text"
+                android:padding="10dp"
+                android:layout_marginBottom="12dp" />
+
+            <EditText
+                android:id="@+id/etMessage"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:hint="Message"
+                android:gravity="top"
+                android:inputType="textMultiLine"
+                android:lines="5"
+                android:background="@android:drawable/edit_text"
+                android:padding="10dp"
+                android:layout_marginBottom="16dp" />
+
+            <Button
+                android:id="@+id/btnSubmit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Submit"
+                android:textAllCaps="false"
+                android:layout_gravity="end"
+                android:backgroundTint="#e0b973"
+                android:textColor="#ffffff" />
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

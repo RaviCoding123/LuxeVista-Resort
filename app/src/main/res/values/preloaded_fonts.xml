@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="preloaded_fonts" translatable="false">
+        <item>@font/akronim</item>
+        <item>@font/amarante</item>
+        <item>@font/architects_daughter</item>
+        <item>@font/archivo_black</item>
+        <item>@font/artifika</item>
+        <item>@font/roboto_regular</item>
+        <item>@font/barriecito</item>
+        <item>@font/berkshire_swash</item>
+    </string-array>
+
+
+
+
+</resources>

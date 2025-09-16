@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Required only for Android 10 and below (API 29 or lower) -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyFoodApp">
+
+        <!-- Registration screen -->
+        <activity
+            android:name=".activities.RegistrationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Login screen -->
+        <activity
+            android:name=".activities.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Welcome screen (Launcher) -->
+        <activity
+            android:name=".activities.WelcomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Main app screen -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:theme="@style/Theme.MyFoodApp.NoActionBar"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Services screen -->
+        <activity
+            android:name=".activities.ServiceActivity"
+            android:exported="true"
+            android:label="Services"
+            android:theme="@style/Theme.MyFoodApp.NoActionBar" />
+
+        <!-- Booking screen -->
+        <activity
+            android:name=".activities.BookingActivity"
+            android:exported="true"
+            android:label="Booking"
+            android:theme="@style/Theme.MyFoodApp.NoActionBar"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.cart.CartActivity"
+            android:exported="true"
+            android:label="Cart"
+            android:theme="@style/Theme.MyFoodApp.NoActionBar" />
+
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+
+    </application>
+</manifest>

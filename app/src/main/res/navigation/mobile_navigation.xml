@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <!-- Home -->
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="extended.ui.myfoodapp.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- Rooms -->
+    <fragment
+        android:id="@+id/nav_gallery"
+        android:name="extended.ui.myfoodapp.ui.gallery.RoomsFragment"
+        android:label="@string/menu_gallery"
+        tools:layout="@layout/fragment_rooms" />
+
+    <!-- Services -->
+    <fragment
+        android:id="@+id/nav_services"
+        android:name="extended.ui.myfoodapp.ui.slideshow.ServicesFragment"
+        android:label="@string/menu_slideshow"
+        tools:layout="@layout/fragment_services" />
+
+    <!-- Booking List -->
+    <fragment
+        android:id="@+id/bookingsFragment"
+        android:name="extended.ui.myfoodapp.ui.BookingsFragment"
+        android:label="@string/booking_screen_title"
+        tools:layout="@layout/fragment_bookings" />
+
+    <!-- Booking Form -->
+    <fragment
+        android:id="@+id/bookingFragment"
+        android:name="extended.ui.myfoodapp.ui.BookingFragment"
+        android:label="@string/booking_label"
+        tools:layout="@layout/fragment_booking" />
+
+    <!-- ✅ Contact Us -->
+    <fragment
+        android:id="@+id/nav_contact"
+        android:name="extended.ui.myfoodapp.ui.ContactUsFragment"
+        android:label="@string/contact_us"
+        tools:layout="@layout/fragment_contact_us" />
+
+</navigation>
